@@ -1,0 +1,636 @@
+{
+  "generatedAt": "2026-06-09T23:49:53.929Z",
+  "totalEntries": 99,
+  "uniqueVideos": 83,
+  "sections": [
+    {
+      "title": "Cervical",
+      "tests": [
+        {
+          "title": "Brachial plexus traction test",
+          "url": "https://www.youtube.com/watch?v=14kIy_cSX58",
+          "embedUrl": "https://www.youtube.com/embed/14kIy_cSX58?rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "ULTT ulna nerve bias",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=5c45018a-2985-4fe1-82ec-afe701273039",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=5c45018a-2985-4fe1-82ec-afe701273039&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "ULTT radial nerve bias",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=11823629-6818-4854-bbc2-afe701273039",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=11823629-6818-4854-bbc2-afe701273039&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "ULTT median, interosseus bias",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=027f9896-d788-4585-98ed-afe70127303a",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=027f9896-d788-4585-98ed-afe70127303a&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "ULTT median, musculocutaneous/axillary",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=073f0101-9ff2-4575-ab3f-afe701273039",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=073f0101-9ff2-4575-ab3f-afe701273039&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Spurling compression",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=149389a0-18c5-4e5e-a4f3-afe70127308b",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=149389a0-18c5-4e5e-a4f3-afe70127308b&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Spurling cervical distraction",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=dc2d6670-9185-431c-ab5b-afe7012730b0",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=dc2d6670-9185-431c-ab5b-afe7012730b0&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Valsalva",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=64a243e0-0f13-443e-b7e6-afe70127656b",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=64a243e0-0f13-443e-b7e6-afe70127656b&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Shoulder abduction",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=75b29508-24de-4854-b679-afe701273091",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=75b29508-24de-4854-b679-afe701273091&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Vertebral artery test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=b02af102-3b3a-4c89-9623-afe701273038",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=b02af102-3b3a-4c89-9623-afe701273038&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Roos test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=e5224f84-62b1-40ec-abba-afe701273091",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=e5224f84-62b1-40ec-abba-afe701273091&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Adson's test",
+          "url": "https://www.youtube.com/watch?v=AET8tNsXuhg",
+          "embedUrl": "https://www.youtube.com/embed/AET8tNsXuhg?rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Eden's test / Military Brace",
+          "url": "https://www.youtube.com/watch?v=Mifo6ZzkNLA&t=22s",
+          "embedUrl": "https://www.youtube.com/embed/Mifo6ZzkNLA?si=4SBaBGhI6SJE5sWn&start=22&rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Tinel sign - brachial plexus",
+          "url": "https://www.youtube.com/watch?v=jvWvW3Bk4R8&t=17s",
+          "embedUrl": "https://www.youtube.com/embed/jvWvW3Bk4R8?si=54wtjVQHspa6NSZZ&start=17&rel=0&wmode=opaque",
+          "type": "YouTube"
+        }
+      ]
+    },
+    {
+      "title": "Scapulothoracic / Glenohumeral",
+      "tests": [
+        {
+          "title": "Load and shift test",
+          "url": "https://www.youtube.com/watch?v=txARar71h5E&t=39s",
+          "embedUrl": "https://www.youtube.com/embed/txARar71h5E?si=H5c9eTf3lYkJ6jE3&start=39&rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Apprehension test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=c6b56fc4-82d0-49c3-979f-afe70127656e",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=c6b56fc4-82d0-49c3-979f-afe70127656e&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Sulcus sign",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=5c8f7e73-4b88-48e6-8da4-afe70127308a",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=5c8f7e73-4b88-48e6-8da4-afe70127308a&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Drop arm test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=47ae69d9-bf8f-4fdc-8c2c-afe70127656c",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=47ae69d9-bf8f-4fdc-8c2c-afe70127656c&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Empty can test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=de626683-4395-404c-bf7c-afe70127656c",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=de626683-4395-404c-bf7c-afe70127656c&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Biceps tension test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=7b036da8-5252-459d-b587-afe7012730b0",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=7b036da8-5252-459d-b587-afe7012730b0&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Biceps load test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=4c773773-e838-4476-b2ed-afe7012730b6",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=4c773773-e838-4476-b2ed-afe7012730b6&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Speed's test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=e79d39e7-9d13-4d86-bd04-afe70127308b",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=e79d39e7-9d13-4d86-bd04-afe70127308b&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Horizontal shoulder adduction",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=af17f73f-dffa-473d-bede-afe7012730ac",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=af17f73f-dffa-473d-bede-afe7012730ac&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Neer impingement",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=3cda2a59-1f88-4eed-8526-afe701273094",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=3cda2a59-1f88-4eed-8526-afe701273094&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Hawkins-Kennedy impingement",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=6ed66ac8-9a1e-4e49-9362-afe7012730ad",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=6ed66ac8-9a1e-4e49-9362-afe7012730ad&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Bear hug - subscapularis",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=46af9c57-05d7-4268-90c8-afe7012730bc",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=46af9c57-05d7-4268-90c8-afe7012730bc&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Lateral lag sign - infraspinatus",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=0182bf48-753e-4179-9e8c-afe7012730ab",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=0182bf48-753e-4179-9e8c-afe7012730ab&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Wall/table/floor push-up test",
+          "url": "https://www.youtube.com/watch?v=JbOMAwlaVcM",
+          "embedUrl": "https://www.youtube.com/embed/JbOMAwlaVcM?rel=0&wmode=opaque",
+          "type": "YouTube"
+        }
+      ]
+    },
+    {
+      "title": "Elbow, Forearm, Wrist and Hand",
+      "tests": [
+        {
+          "title": "Elbow valgus stress test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=72ea5818-a24e-49ec-bb48-afe701273039",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=72ea5818-a24e-49ec-bb48-afe701273039&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Elbow varus stress test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=fc095238-47d1-4eb7-b877-afe7012730ac",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=fc095238-47d1-4eb7-b877-afe7012730ac&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Cozen's test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=85cd75fd-fc8c-40fc-805a-afe7012730b0",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=85cd75fd-fc8c-40fc-805a-afe7012730b0&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Resisted 3rd digit extension",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=6b593efd-5bf1-4b26-abf3-afe701273091",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=6b593efd-5bf1-4b26-abf3-afe701273091&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Passive lateral epicondylitis test (Mill's test)",
+          "url": "https://www.youtube.com/watch?v=9_QR_2jeIsY&t=25s",
+          "embedUrl": "https://www.youtube.com/embed/9_QR_2jeIsY?start=25&rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Reverse Cozen's test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=54375580-1d49-4fa7-9de2-afe701273093",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=54375580-1d49-4fa7-9de2-afe701273093&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Passive medial epicondyle test",
+          "url": "https://www.youtube.com/watch?v=TuqBS3d7cFs",
+          "embedUrl": "https://www.youtube.com/embed/TuqBS3d7cFs?rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Tinel sign - ulnar nerve",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=32485089-d6a2-4015-8d9e-afe7012730af",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=32485089-d6a2-4015-8d9e-afe7012730af&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Elbow flexion test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=3eea6ca6-359f-45fb-ac68-afe7012730af",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=3eea6ca6-359f-45fb-ac68-afe7012730af&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Finkelstein's test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=81c6f9ed-a42e-4551-bacf-afe7012730ae",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=81c6f9ed-a42e-4551-bacf-afe7012730ae&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Carpal tunnel compression",
+          "url": "https://www.youtube.com/watch?v=ra_DwnrU2jY",
+          "embedUrl": "https://www.youtube.com/embed/ra_DwnrU2jY?rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Pronator teres compression",
+          "url": "https://www.youtube.com/watch?v=mJi8ttrdRLI",
+          "embedUrl": "https://www.youtube.com/embed/mJi8ttrdRLI?si=nYcEH2zP8-y0ITJu&rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Reverse Phalen's test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=2fec5933-f566-4f4b-bd6f-afe701273091",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=2fec5933-f566-4f4b-bd6f-afe701273091&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Valgus/varus DIP and PIP",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=e7a39e7e-5f15-4933-87be-afe701273038",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=e7a39e7e-5f15-4933-87be-afe701273038&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "TFCC load test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=0a5c7e50-04d2-4d04-b787-afe701273084",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=0a5c7e50-04d2-4d04-b787-afe701273084&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        }
+      ]
+    },
+    {
+      "title": "Lumbar / Sacroiliac Joint",
+      "tests": [
+        {
+          "title": "Slump test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=b7d12ae0-87ba-4cc3-962e-afe701276766",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=b7d12ae0-87ba-4cc3-962e-afe701276766&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Sit and reach",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=fe0bb30a-3f26-483f-b670-afe70127656b",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=fe0bb30a-3f26-483f-b670-afe70127656b&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Valsalva",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=64a243e0-0f13-443e-b7e6-afe70127656b",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=64a243e0-0f13-443e-b7e6-afe70127656b&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Passive straight leg raise (Lasègue)",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=a402d52b-131e-4c00-a017-afe701274796",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=a402d52b-131e-4c00-a017-afe701274796&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "90/90 hamstring test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=959db821-0bba-4d85-a5fd-afe701276776",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=959db821-0bba-4d85-a5fd-afe701276776&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Cluster Laslett - SIJ compression",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=7900baa4-89e1-4874-af68-afe70127479e",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=7900baa4-89e1-4874-af68-afe70127479e&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Cluster Laslett - distraction",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=7900baa4-89e1-4874-af68-afe70127479e",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=7900baa4-89e1-4874-af68-afe70127479e&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Cluster Laslett - sacral thrust",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=7900baa4-89e1-4874-af68-afe70127479e",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=7900baa4-89e1-4874-af68-afe70127479e&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Cluster Laslett - thigh thrust",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=7900baa4-89e1-4874-af68-afe70127479e",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=7900baa4-89e1-4874-af68-afe70127479e&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Thomas test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=920c35c9-adeb-4025-a3e5-afe701276766",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=920c35c9-adeb-4025-a3e5-afe701276766&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "FABER",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=f8f14240-d521-4f6e-8bae-afe70127676a",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=f8f14240-d521-4f6e-8bae-afe70127676a&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "FADIR",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=f8f14240-d521-4f6e-8bae-afe70127676a",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=f8f14240-d521-4f6e-8bae-afe70127676a&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Kemp's test / rear quadrant test",
+          "url": "https://www.youtube.com/watch?v=4GBjhAcwh90",
+          "embedUrl": "https://www.youtube.com/embed/4GBjhAcwh90?rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Ober's test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=a5def98d-808f-45d8-9118-afe701276767",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=a5def98d-808f-45d8-9118-afe701276767&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        }
+      ]
+    },
+    {
+      "title": "Pelvis / Hip",
+      "tests": [
+        {
+          "title": "FAIR test",
+          "url": "https://www.youtube.com/watch?v=QvsNjFYYrN0&t=141s",
+          "embedUrl": "https://www.youtube.com/embed/QvsNjFYYrN0?si=_jcFhmWAdripThay&start=141&rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Active piriformis test",
+          "url": "https://www.youtube.com/watch?v=qZzjXIXZL88&t=124s",
+          "embedUrl": "https://www.youtube.com/embed/qZzjXIXZL88?si=0ksqRdEe0Rlen8L4&start=124&rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "External rotation de-rotation test",
+          "url": "https://www.youtube.com/watch?v=nwBnc3I53QY",
+          "embedUrl": "https://www.youtube.com/watch?v=nwBnc3I53QY",
+          "type": "YouTube"
+        },
+        {
+          "title": "Hip scouring test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=15feb384-3906-4e0a-af3e-afe70127479b",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=15feb384-3906-4e0a-af3e-afe70127479b&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Stinchfield test (resisted SLR)",
+          "url": "https://www.youtube.com/watch?v=NchWw6kxSgA",
+          "embedUrl": "https://www.youtube.com/embed/NchWw6kxSgA?rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "FABER",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=f8f14240-d521-4f6e-8bae-afe70127676a",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=f8f14240-d521-4f6e-8bae-afe70127676a&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "FADIR",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=f8f14240-d521-4f6e-8bae-afe70127676a",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=f8f14240-d521-4f6e-8bae-afe70127676a&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Femoral nerve traction test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=bd3c9894-0a86-449f-97c5-afe70127479b",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=bd3c9894-0a86-449f-97c5-afe70127479b&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Ober's test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=a5def98d-808f-45d8-9118-afe701276767",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=a5def98d-808f-45d8-9118-afe701276767&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Thomas test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=920c35c9-adeb-4025-a3e5-afe701276766",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=920c35c9-adeb-4025-a3e5-afe701276766&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Adductor squeeze",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=a8ade9b7-bdfa-4d7b-bbcb-afe701276776",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=a8ade9b7-bdfa-4d7b-bbcb-afe701276776&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Trendelenburg test (static)",
+          "url": "https://www.youtube.com/watch?v=0rcczDEWDqU&t=14s",
+          "embedUrl": "https://www.youtube.com/embed/0rcczDEWDqU?start=14&rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Trendelenburg (dynamic)",
+          "url": "https://www.youtube.com/watch?v=0rcczDEWDqU&t=14s",
+          "embedUrl": "https://www.youtube.com/embed/0rcczDEWDqU?start=14&rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "90/90 hamstrings",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=959db821-0bba-4d85-a5fd-afe701276776",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=959db821-0bba-4d85-a5fd-afe701276776&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        }
+      ]
+    },
+    {
+      "title": "Knee / Thigh",
+      "tests": [
+        {
+          "title": "Eccentric step-down test",
+          "url": "https://www.youtube.com/watch?v=Io0TgfyQLAk&t=81s",
+          "embedUrl": "https://www.youtube.com/embed/Io0TgfyQLAk?si=K5LsQ_o8hCW2IbCc&start=81&rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Patella apprehension",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=1b2a29dc-d4c0-4da7-8c1e-afe701276766",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=1b2a29dc-d4c0-4da7-8c1e-afe701276766&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Patella grind",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=1b2a29dc-d4c0-4da7-8c1e-afe701276766",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=1b2a29dc-d4c0-4da7-8c1e-afe701276766&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "McMurray test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=3d3ff676-6552-4896-acb4-afe701276768",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=3d3ff676-6552-4896-acb4-afe701276768&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Thessaly test",
+          "url": "https://www.youtube.com/watch?v=r5PK8iPEcE8",
+          "embedUrl": "https://www.youtube.com/embed/r5PK8iPEcE8?rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Apley compression/distraction",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=f5d6a6d4-8c23-4c47-a39b-afe70127676a",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=f5d6a6d4-8c23-4c47-a39b-afe70127676a&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Valgus stress test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=1ed715d5-070a-4bb7-8812-afe7012767c1",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=1ed715d5-070a-4bb7-8812-afe7012767c1&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Varus stress test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=1ed715d5-070a-4bb7-8812-afe7012767c1",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=1ed715d5-070a-4bb7-8812-afe7012767c1&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Anterior drawer",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=e92c7ee7-f577-41fb-9b8a-afe7011ee0f7",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=e92c7ee7-f577-41fb-9b8a-afe7011ee0f7&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Lachman's test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=e92c7ee7-f577-41fb-9b8a-afe7011ee0f7",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=e92c7ee7-f577-41fb-9b8a-afe7011ee0f7&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Posterior drawer",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=e92c7ee7-f577-41fb-9b8a-afe7011ee0f7",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=e92c7ee7-f577-41fb-9b8a-afe7011ee0f7&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Askling H-test",
+          "url": "https://www.youtube.com/watch?v=BujRlvjZud4",
+          "embedUrl": "https://www.youtube.com/embed/BujRlvjZud4?rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Noble compression",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=12becd88-ab69-4b94-8669-afe701276768",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=12becd88-ab69-4b94-8669-afe701276768&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Thomas test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=920c35c9-adeb-4025-a3e5-afe701276766",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=920c35c9-adeb-4025-a3e5-afe701276766&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        }
+      ]
+    },
+    {
+      "title": "Leg / Ankle / Foot",
+      "tests": [
+        {
+          "title": "Tinel's sign - ankle",
+          "url": "https://www.youtube.com/watch?v=sAhEhWYmkEQ&t=30s",
+          "embedUrl": "https://www.youtube.com/embed/sAhEhWYmkEQ?si=SLNo_bReBjXpbf0f&start=30&rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Homan's sign",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=b46a909e-f880-4172-bc32-afe701276769",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=b46a909e-f880-4172-bc32-afe701276769&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Ottawa Ankle Rules (OAR) - no dedicated video found",
+          "url": null,
+          "embedUrl": null,
+          "type": "Unavailable"
+        },
+        {
+          "title": "Anterior drawer",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=494e7f9d-b55c-4c1b-b968-afe701276775",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=494e7f9d-b55c-4c1b-b968-afe701276775&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Posterior drawer",
+          "url": "https://www.youtube.com/watch?v=r-zcIq49Qmw",
+          "embedUrl": "https://www.youtube.com/embed/r-zcIq49Qmw?rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Feiss line",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=b446cbb0-db3a-4007-96c0-afe701276769",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=b446cbb0-db3a-4007-96c0-afe701276769&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Kleiger's external rotation test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=468c2208-0740-47c2-8382-afe70127479b",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=468c2208-0740-47c2-8382-afe70127479b&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Morton's neuroma test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=2c5cde63-1ea8-4c4f-b6c0-afe701276767",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=2c5cde63-1ea8-4c4f-b6c0-afe701276767&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Talar tilt test",
+          "url": "https://deakin.au.panopto.com/Panopto/Pages/Viewer.aspx?id=ee595162-3b23-4508-ba7d-afe701274796",
+          "embedUrl": "https://deakin.au.panopto.com/Panopto/Pages/Embed.aspx?id=ee595162-3b23-4508-ba7d-afe701274796&autoplay=false&offerviewer=true&showtitle=true&showbrand=true&captions=true&interactivity=all",
+          "type": "Panopto"
+        },
+        {
+          "title": "Syndesmosis squeeze test",
+          "url": "https://www.youtube.com/watch?v=ANgWSz0UoDg",
+          "embedUrl": "https://www.youtube.com/embed/ANgWSz0UoDg?rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Royal London Hospital test - Achilles tendinopathy",
+          "url": "https://www.youtube.com/watch?v=VEOL0tX2rcQ&t=19s",
+          "embedUrl": "https://www.youtube.com/embed/VEOL0tX2rcQ?si=DWM0E--AwLjzmnIT&start=19&rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Knee wall lunge / ankle wall test",
+          "url": "https://www.youtube.com/watch?v=U7woPNLUT3Q&t=19s",
+          "embedUrl": "https://www.youtube.com/embed/U7woPNLUT3Q?si=skmnj7qEo6CM2vnL&start=19&rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Windlass test",
+          "url": "https://www.youtube.com/watch?v=GasNbVVD_4w",
+          "embedUrl": "https://www.youtube.com/embed/GasNbVVD_4w?si=dIldslSD-Rdag94m&rel=0&wmode=opaque",
+          "type": "YouTube"
+        },
+        {
+          "title": "Square hop test",
+          "url": "https://www.youtube.com/watch?v=aJ0tT0lqsMw",
+          "embedUrl": "https://www.youtube.com/embed/aJ0tT0lqsMw?rel=0&wmode=opaque",
+          "type": "YouTube"
+        }
+      ]
+    }
+  ]
+}
