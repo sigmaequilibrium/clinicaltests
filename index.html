@@ -1,6 +1,257 @@
 <!doctype html>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=player.html">
-<title>HSE707 Video Player</title>
-<a href="player.html">Open HSE707 Video Player</a>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HSE707 assessment player</title>
+  <meta name="description" content="The course videos for the HSE707 physical assessment tests, by body region, with marks and a quiz for revision.">
+  <meta name="theme-color" content="#10202b">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="preload" href="fonts/barlow-semi-condensed-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assessment-data.json" as="fetch" crossorigin>
+  <link rel="modulepreload" href="logic.js">
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>.app { display: none; }</style></noscript>
+</head>
+<body>
+  <!-- Drawings used more than once. style.css colours the part of the figure that belongs to a region. -->
+  <svg width="0" height="0" class="drawings" aria-hidden="true">
+    <symbol id="figure" viewBox="4 0 112 291">
+      <path class="neck" d="M60,1C69.5,1,74,8,74,17C74,27,67.5,37,60,37C52.5,37,46,27,46,17C46,8,50.5,1,60,1zM60,41.5L66.5,41.5C67,45,68,48,70,50.5L60,50.5L50,50.5C52,48,53,45,53.5,41.5L60,41.5z"/>
+      <path class="shoulder" d="M60,55L72,55C78,58.5,85,60.5,90,62C91,68,90,74,87.5,79L60,79L32.5,79C30,74,29,68,30,62C35,60.5,42,58.5,48,55L60,55zM94.5,63.5C102,66.5,105,73,105,81C105,90,106,97,106.5,105L97.5,106C96,98,94,90,92,82C94,76,95,70,94.5,63.5zM25.5,63.5C18,66.5,15,73,15,81C15,90,14,97,13.5,105L22.5,106C24,98,26,90,28,82C26,76,25,70,25.5,63.5z"/>
+      <path class="ribs" d="M60,83.5L86,83.5C84,90,82,97,81,104L60,104L39,104C38,97,36,90,34,83.5L60,83.5z"/>
+      <path class="arm" d="M97.5,110.5L106.5,109.5C109,120,110,133,110.5,146L102.5,147C100.5,134,98,122,97.5,110.5zM22.5,110.5L13.5,109.5C11,120,10,133,9.5,146L17.5,147C19.5,134,22,122,22.5,110.5zM102.5,151.5L111,151C113.5,156,113,166,109.5,172C106.5,173,104,170,103.5,166C102.5,161,102,156,102.5,151.5zM17.5,151.5L9,151C6.5,156,7,166,10.5,172C13.5,173,16,170,16.5,166C17.5,161,18,156,17.5,151.5z"/>
+      <path class="back" d="M60,108.5L80.5,108.5C80.5,114,81,119,82.5,124L60,124L37.5,124C39,119,39.5,114,39.5,108.5L60,108.5z"/>
+      <path class="hip" d="M60,128.5L83.5,128.5C86.5,135,88.5,143,89.5,154L89.5,158L63,158C62,160.5,61,161,60,161C59,161,58,160.5,57,158L30.5,158L30.5,154C31.5,143,33.5,135,36.5,128.5L60,128.5z"/>
+      <path class="thigh" d="M62.5,163L89.5,162.5C89.5,177,85.5,190,82,203L68.5,203C66,192,63,178,62.5,163zM57.5,163L30.5,162.5C30.5,177,34.5,190,38,203L51.5,203C54,192,57,178,57.5,163zM68.5,207.5L81.5,207.5C82.5,212,82,217,80.5,221L69.5,221C68,217,68,212,68.5,207.5zM51.5,207.5L38.5,207.5C37.5,212,38,217,39.5,221L50.5,221C52,217,52,212,51.5,207.5z"/>
+      <path class="leg" d="M69,225.5L81,225.5C84,236,82,252,78,271L70.5,271C69.5,256,66,242,69,225.5zM51,225.5L39,225.5C36,236,38,252,42,271L49.5,271C50.5,256,54,242,51,225.5zM70.5,275.5L78,275.5C80,279,85,283,87,286C87.5,289,85,290,82,290L72,290C69.5,287,69.5,280,70.5,275.5zM49.5,275.5L42,275.5C40,279,35,283,33,286C32.5,289,35,290,38,290L48,290C50.5,287,50.5,280,49.5,275.5z"/>
+    </symbol>
+    <symbol id="icon-prev" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="icon-next" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="icon-got" viewBox="0 0 24 24"><path d="M5 12.5l4.7 4.7L19 7.5"/></symbol>
+    <symbol id="icon-practise" viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 1 1-2.4-5.5M19.5 4v4.5H15"/></symbol>
+    <symbol id="icon-open" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8M18.5 14v4.5h-13v-13H10"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><path d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13zM15.5 15.5L20 20"/></symbol>
+  </svg>
+
+  <p class="unseen" id="status" role="status"></p>
+
+  <main class="app" id="app" data-mode="list">
+    <button class="skip" id="skip" type="button">Skip to the list of tests</button>
+
+    <section class="watch" aria-label="Video">
+      <div class="quiz-bar">
+        <p id="progress"></p>
+        <button class="button" id="end" type="button">End quiz</button>
+      </div>
+
+      <div class="stage" id="player">
+        <div class="card" id="loading">
+          <svg class="figure" aria-hidden="true"><use href="#figure"/></svg>
+          <p>Loading the list of tests</p>
+        </div>
+        <div class="card" id="failed" hidden>
+          <svg class="figure" aria-hidden="true"><use href="#figure"/></svg>
+          <div>
+            <h1 class="lead">The list of tests did not load.</h1>
+            <p id="reason"></p>
+            <button class="button strong" id="retry" type="button">Try again</button>
+          </div>
+        </div>
+        <div class="card" id="disk" hidden>
+          <svg class="figure" aria-hidden="true"><use href="#figure"/></svg>
+          <p>This page cannot load its list when it is opened from disk: run
+            <code>python3 <span>-m</span> http.server 8330 <span>--bind</span> 127.0.0.1</code> in this folder
+            (on Windows, <code>py</code> instead of <code>python3</code>), then open
+            <a href="http://127.0.0.1:8330/">http://127.0.0.1:8330/</a> in the browser.</p>
+        </div>
+        <div class="card" id="broken" hidden>
+          <svg class="figure" aria-hidden="true"><use href="#figure"/></svg>
+          <div>
+            <h1 class="lead">Part of this page did not load.</h1>
+            <p>Check your connection, then reload the page.</p>
+          </div>
+        </div>
+        <div class="card" id="no-video" hidden>
+          <svg class="figure" aria-hidden="true"><use href="#figure"/></svg>
+          <div>
+            <p class="lead">No dedicated video was found in the course pages for this test.</p>
+            <p>Use the assessment sheet and course notes for this item.</p>
+          </div>
+        </div>
+        <div class="card" id="other-link" hidden>
+          <div>
+            <p class="lead">This video cannot play inside the page.</p>
+            <p>Use the Open original button.</p>
+          </div>
+        </div>
+        <div class="card" id="question" hidden>
+          <svg class="figure" aria-hidden="true"><use href="#figure"/></svg>
+          <div>
+            <h1 id="question-name"></h1>
+            <p id="question-region"></p>
+            <p>Perform it or describe it. Then check the video.</p>
+            <button class="button strong" id="show" type="button">Show video</button>
+          </div>
+        </div>
+        <div class="card" id="round" hidden>
+          <div>
+            <h1>Every test in this round has come up</h1>
+            <p id="round-result"></p>
+            <button class="button strong" id="again" type="button">Go again</button>
+          </div>
+        </div>
+      </div>
+
+      <fieldset class="tools" id="tools" aria-label="Marks and moving between tests" tabindex="-1" disabled>
+        <button class="button" id="prev" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-prev"/></svg><span>Prev</span></button>
+        <button class="button mark" id="got" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-got"/></svg><span>Got it</span></button>
+        <button class="button mark" id="practise" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-practise"/></svg><span>Practise more</span></button>
+        <button class="button" id="next" type="button"><span>Next</span><svg class="icon" aria-hidden="true"><use href="#icon-next"/></svg></button>
+      </fieldset>
+
+      <div class="about" id="about" hidden>
+        <p class="notice" id="notice" hidden></p>
+        <h1 id="title" tabindex="-1"></h1>
+        <p id="where"><span id="place-name"></span><span id="number"></span></p>
+        <p id="login" hidden>Needs a Deakin login. If no video shows, open the original.</p>
+        <a class="button" id="open" href="#" target="_blank" rel="noopener"><span>Open original</span><svg class="icon" aria-hidden="true"><use href="#icon-open"/></svg></a>
+      </div>
+
+      <svg class="figure place" id="place" aria-hidden="true"><use href="#figure"/></svg>
+      <div class="regions" id="regions" role="group" aria-label="Show one region"></div>
+    </section>
+
+    <section class="browse" aria-label="List of tests">
+      <div class="ruler" id="ruler" aria-hidden="true"></div>
+      <div class="brand">
+        <p class="name">HSE707 assessment player</p>
+        <p id="overall"></p>
+      </div>
+
+      <fieldset class="filters" id="filters" aria-label="Search and filter" disabled>
+        <div class="search">
+          <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
+          <input id="search" type="search" placeholder="Search tests" aria-label="Search tests" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+        </div>
+        <button class="button" id="filter" type="button" aria-expanded="false" aria-controls="menus">Filter</button>
+        <button class="button strong" id="quiz" type="button">Quiz me</button>
+        <div class="menus" id="menus">
+          <select id="region" aria-label="Region" autocomplete="off"><option value="">All regions</option></select>
+          <select id="mark" aria-label="Mark" autocomplete="off">
+            <option value="">Any mark</option>
+            <option value="got">Got it</option>
+            <option value="practise">Practise more</option>
+            <option value="none">Not marked</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <div class="scroller" id="scroller">
+        <div class="overview" id="overview" hidden>
+          <p class="total"><i class="tick" data-mark="got"></i><span id="count-got"></span></p>
+          <p class="total"><i class="tick" data-mark="practise"></i><span id="count-practise"></span></p>
+          <p class="total"><i class="tick" data-mark="none"></i><span id="count-none"></span></p>
+          <p id="saving">Marks are saved on this device only.</p>
+          <button class="link" id="reset" type="button" aria-disabled="true">Reset<span> marks</span></button>
+          <button class="link" id="help" type="button">Keyboard shortcuts</button>
+        </div>
+        <p class="filtered" id="filtered" hidden><span id="filtered-count"></span> <button class="link" id="show-all" type="button">Show all</button></p>
+        <div class="empty" id="empty" hidden>
+          <p>No tests match this search and filter.</p>
+          <button class="button" id="clear" type="button">Clear search and filter</button>
+        </div>
+        <div id="list"></div>
+      </div>
+    </section>
+  </main>
+
+  <noscript>
+    <div class="no-script">
+      <h1>HSE707 assessment player</h1>
+      <p>This page needs JavaScript to list and play the videos.</p>
+      <p>Every test and its link is in the data file: <a href="assessment-data.json">assessment-data.json</a></p>
+    </div>
+  </noscript>
+
+  <dialog id="reset-dialog" aria-labelledby="reset-title">
+    <form method="dialog">
+      <h2 id="reset-title">Remove all marks?</h2>
+      <p>This takes off every Got it and Practise more mark on this device. It cannot be undone.</p>
+      <div class="choices">
+        <button class="button" value="keep">Keep marks</button>
+        <button class="button strong" value="remove">Remove marks</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="help-dialog" aria-labelledby="help-title">
+    <form method="dialog">
+      <h2 id="help-title" tabindex="-1" autofocus>Keyboard shortcuts</h2>
+      <dl>
+        <div><dt><kbd>/</kbd></dt><dd>Search</dd></div>
+        <div><dt><kbd>N</kbd></dt><dd>Next</dd></div>
+        <div><dt><kbd>P</kbd></dt><dd>Previous</dd></div>
+        <div><dt><kbd>G</kbd></dt><dd>Got it</dd></div>
+        <div><dt><kbd>M</kbd></dt><dd>Practise more</dd></div>
+        <div><dt><kbd>Q</kbd></dt><dd>Quiz me</dd></div>
+        <div><dt><kbd>V</kbd></dt><dd>Show video, in the quiz</dd></div>
+        <div><dt><kbd>Esc</kbd></dt><dd>Clear the search, or end the quiz</dd></div>
+        <div><dt><kbd>?</kbd></dt><dd>This list</dd></div>
+      </dl>
+      <p>While you type, only Esc works. No shortcut works while a menu or the video itself has the focus.</p>
+      <label><input type="checkbox" id="use-shortcuts" checked> Use these shortcuts (Esc stays on)</label>
+      <div class="choices">
+        <button class="button strong" value="close">Close</button>
+      </div>
+    </form>
+  </dialog>
+
+  <template id="group-template">
+    <section class="group">
+      <div class="heading">
+        <svg class="figure" aria-hidden="true"><use href="#figure"/></svg>
+        <h2></h2>
+        <p></p>
+        <span class="ticks" aria-hidden="true"></span>
+      </div>
+      <ul></ul>
+    </section>
+  </template>
+
+  <template id="row-template">
+    <li>
+      <a class="row">
+        <span class="number"></span>
+        <span class="title"></span>
+        <span class="flag"><svg class="icon" aria-hidden="true"><use/></svg><span class="unseen"></span></span>
+      </a>
+    </li>
+  </template>
+
+  <template id="region-template">
+    <button type="button" aria-pressed="false">
+      <svg class="figure" aria-hidden="true"><use href="#figure"/></svg>
+      <span class="title"></span>
+      <span class="ticks" aria-hidden="true"></span>
+      <span class="count"></span>
+    </button>
+  </template>
+
+  <script>
+    // app.js is a module, and browsers do not run modules from disk. This part is a plain script,
+    // so it can say what is wrong when app.js does not arrive or cannot start.
+    function scriptFailed() {
+      const loading = document.getElementById('loading');
+      if (loading.hidden) return; // it had already started
+      loading.hidden = true;
+      document.getElementById('app').dataset.mode = 'stopped';
+      document.getElementById(location.protocol === 'file:' ? 'disk' : 'broken').hidden = false;
+    }
+    addEventListener('error', scriptFailed);
+    addEventListener('unhandledrejection', scriptFailed);
+  </script>
+  <script type="module" src="app.js" onerror="scriptFailed()"></script>
+</body>
+</html>
