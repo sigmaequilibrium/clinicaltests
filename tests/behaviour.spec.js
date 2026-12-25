@@ -248,7 +248,10 @@ test.describe('marks', () => {
     const answer = async how => {
       await page.click('#reset');
       await expect(dialog).toContainText('Remove all marks?');
+      // The browser closes the dialog first and tells the page a moment later. The marks are read after that.
+      await dialog.evaluate(box => { box.told = new Promise(done => box.addEventListener('close', () => done(), { once: true })); });
       await how();
+      await dialog.evaluate(box => box.told);
       await expect(dialog).toBeHidden();
     };
     await answer(() => page.click('text=Keep marks'));
