@@ -1,0 +1,13 @@
+{
+  "name": "clinicaltests",
+  "private": true,
+  "description": "Tests for the HSE707 assessment player. The page itself needs nothing installed.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "test:browser": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0"
+  }
+}
